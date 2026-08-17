@@ -39,6 +39,7 @@ func Crawl(url string, depth int, fetcher Fetcher) {
 	for _, u := range urls {
 		s.mu.Lock()
 		if s.visited[u] == true {
+
 			s.mu.Unlock()
 			continue
 		}
